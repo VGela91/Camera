@@ -5,8 +5,13 @@
   "scripts": {
     "start": "expo start",
     "reset-project": "node ./scripts/reset-project.js",
+<<<<<<< HEAD
     "android": "expo run:android",
     "ios": "expo run:ios",
+=======
+    "android": "expo start --android",
+    "ios": "expo start --ios",
+>>>>>>> 58541a8 (Initial commit)
     "web": "expo start --web",
     "lint": "expo lint"
   },
@@ -22,7 +27,10 @@
     "expo-haptics": "~14.1.4",
     "expo-image": "~2.4.0",
     "expo-linking": "~7.1.7",
+<<<<<<< HEAD
     "expo-media-library": "~17.1.7",
+=======
+>>>>>>> 58541a8 (Initial commit)
     "expo-router": "~5.1.4",
     "expo-splash-screen": "~0.30.10",
     "expo-status-bar": "~2.2.3",
@@ -36,16 +44,25 @@
     "react-native-reanimated": "~3.17.4",
     "react-native-safe-area-context": "5.4.0",
     "react-native-screens": "~4.11.1",
+<<<<<<< HEAD
     "react-native-vision-camera": "^4.7.1",
+=======
+>>>>>>> 58541a8 (Initial commit)
     "react-native-web": "~0.20.0",
     "react-native-webview": "13.13.5"
   },
   "devDependencies": {
     "@babel/core": "^7.25.2",
     "@types/react": "~19.0.10",
+<<<<<<< HEAD
     "eslint": "^9.25.0",
     "eslint-config-expo": "~9.2.0",
     "typescript": "~5.8.3"
+=======
+    "typescript": "~5.8.3",
+    "eslint": "^9.25.0",
+    "eslint-config-expo": "~9.2.0"
+>>>>>>> 58541a8 (Initial commit)
   },
   "private": true
 }
